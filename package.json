@@ -1,0 +1,7 @@
+{
+  "name": "twiggy-genie",
+  "type": "module",
+  "private": true,
+  "dependencies": { "@modelcontextprotocol/server": "^2.0.0", "@modelcontextprotocol/node": "^2.0.0", "zod": "^4.2.0" },
+  "scripts": { "start": "node --experimental-strip-types src/server.ts", "test": "node --experimental-strip-types --test test/*.test.ts" }
+}
